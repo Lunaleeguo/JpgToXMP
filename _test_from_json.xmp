@@ -1,0 +1,380 @@
+<?xpacket begin='﻿' id='W5M0MpCehiHzreSzNTczkc9d'?>
+<x:xmpmeta xmlns:x='adobe:ns:meta/' x:xmptk='Image::ExifTool 12.93'>
+<rdf:RDF xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#'>
+
+ <rdf:Description rdf:about=''
+  xmlns:aux='http://ns.adobe.com/exif/1.0/aux/'>
+  <aux:DistortionCorrectionAlreadyApplied>True</aux:DistortionCorrectionAlreadyApplied>
+  <aux:LateralChromaticAberrationCorrectionAlreadyApplied>True</aux:LateralChromaticAberrationCorrectionAlreadyApplied>
+  <aux:Lens>E 28-75mm F2.8-2.8</aux:Lens>
+  <aux:LensDistortInfo>1049556906/1073741824 20058264/1073741824 3724479/1073741824 374170/1073741824</aux:LensDistortInfo>
+  <aux:VignetteCorrectionAlreadyApplied>True</aux:VignetteCorrectionAlreadyApplied>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:crs='http://ns.adobe.com/camera-raw-settings/1.0/'>
+  <crs:AlreadyApplied>True</crs:AlreadyApplied>
+  <crs:AutoLateralCA>1</crs:AutoLateralCA>
+  <crs:Blacks2012>-11</crs:Blacks2012>
+  <crs:BlueHue>-46</crs:BlueHue>
+  <crs:BlueSaturation>-44</crs:BlueSaturation>
+  <crs:CameraProfile>Adobe Standard</crs:CameraProfile>
+  <crs:CameraProfileDigest>5487194BEED499508DB3EF5E70573EB9</crs:CameraProfileDigest>
+  <crs:CircularGradientBasedCorrections>
+   <rdf:Seq>
+    <rdf:li rdf:parseType='Resource'>
+     <crs:CorrectionActive>True</crs:CorrectionActive>
+     <crs:CorrectionAmount>1.000000</crs:CorrectionAmount>
+     <crs:CorrectionMasks>
+      <rdf:Seq>
+       <rdf:li rdf:parseType='Resource'>
+        <crs:Angle>0.000000</crs:Angle>
+        <crs:Bottom>0.442828</crs:Bottom>
+        <crs:Feather>+100</crs:Feather>
+        <crs:Flipped>True</crs:Flipped>
+        <crs:Left>0.094042</crs:Left>
+        <crs:MaskValue>1.000000</crs:MaskValue>
+        <crs:Midpoint>+50</crs:Midpoint>
+        <crs:Right>0.692229</crs:Right>
+        <crs:Roundness>0</crs:Roundness>
+        <crs:Top>0.151530</crs:Top>
+        <crs:Version>+2</crs:Version>
+        <crs:What>Mask/CircularGradient</crs:What>
+       </rdf:li>
+      </rdf:Seq>
+     </crs:CorrectionMasks>
+     <crs:LocalBlacks2012>0.000000</crs:LocalBlacks2012>
+     <crs:LocalBrightness>0.000000</crs:LocalBrightness>
+     <crs:LocalClarity>0.000000</crs:LocalClarity>
+     <crs:LocalClarity2012>0.000000</crs:LocalClarity2012>
+     <crs:LocalContrast>0.000000</crs:LocalContrast>
+     <crs:LocalContrast2012>0.000000</crs:LocalContrast2012>
+     <crs:LocalDefringe>0.000000</crs:LocalDefringe>
+     <crs:LocalDehaze>0.000000</crs:LocalDehaze>
+     <crs:LocalExposure>0.000000</crs:LocalExposure>
+     <crs:LocalExposure2012>0.062500</crs:LocalExposure2012>
+     <crs:LocalHighlights2012>0.000000</crs:LocalHighlights2012>
+     <crs:LocalHue>0.000000</crs:LocalHue>
+     <crs:LocalLuminanceNoise>0.000000</crs:LocalLuminanceNoise>
+     <crs:LocalMoire>0.000000</crs:LocalMoire>
+     <crs:LocalSaturation>0.000000</crs:LocalSaturation>
+     <crs:LocalShadows2012>0.000000</crs:LocalShadows2012>
+     <crs:LocalSharpness>0.000000</crs:LocalSharpness>
+     <crs:LocalTemperature>0.010000</crs:LocalTemperature>
+     <crs:LocalTexture>0.000000</crs:LocalTexture>
+     <crs:LocalTint>0.010000</crs:LocalTint>
+     <crs:LocalWhites2012>0.000000</crs:LocalWhites2012>
+     <crs:What>Correction</crs:What>
+    </rdf:li>
+   </rdf:Seq>
+  </crs:CircularGradientBasedCorrections>
+  <crs:Clarity2012>-5</crs:Clarity2012>
+  <crs:ColorGradeBlending>100</crs:ColorGradeBlending>
+  <crs:ColorGradeGlobalHue>0</crs:ColorGradeGlobalHue>
+  <crs:ColorGradeGlobalLum>0</crs:ColorGradeGlobalLum>
+  <crs:ColorGradeGlobalSat>0</crs:ColorGradeGlobalSat>
+  <crs:ColorGradeHighlightLum>0</crs:ColorGradeHighlightLum>
+  <crs:ColorGradeMidtoneHue>0</crs:ColorGradeMidtoneHue>
+  <crs:ColorGradeMidtoneLum>0</crs:ColorGradeMidtoneLum>
+  <crs:ColorGradeMidtoneSat>0</crs:ColorGradeMidtoneSat>
+  <crs:ColorGradeShadowLum>0</crs:ColorGradeShadowLum>
+  <crs:ColorNoiseReduction>40</crs:ColorNoiseReduction>
+  <crs:ColorNoiseReductionDetail>62</crs:ColorNoiseReductionDetail>
+  <crs:ColorNoiseReductionSmoothness>42</crs:ColorNoiseReductionSmoothness>
+  <crs:Contrast2012>+5</crs:Contrast2012>
+  <crs:ConvertToGrayscale>False</crs:ConvertToGrayscale>
+  <crs:CropAngle>0</crs:CropAngle>
+  <crs:CropBottom>0.890929</crs:CropBottom>
+  <crs:CropConstrainToWarp>0</crs:CropConstrainToWarp>
+  <crs:CropLeft>0</crs:CropLeft>
+  <crs:CropRight>0.910951</crs:CropRight>
+  <crs:CropTop>0</crs:CropTop>
+  <crs:DefringeGreenAmount>0</crs:DefringeGreenAmount>
+  <crs:DefringeGreenHueHi>60</crs:DefringeGreenHueHi>
+  <crs:DefringeGreenHueLo>40</crs:DefringeGreenHueLo>
+  <crs:DefringePurpleAmount>0</crs:DefringePurpleAmount>
+  <crs:DefringePurpleHueHi>70</crs:DefringePurpleHueHi>
+  <crs:DefringePurpleHueLo>30</crs:DefringePurpleHueLo>
+  <crs:Dehaze>0</crs:Dehaze>
+  <crs:Exposure2012>0.00</crs:Exposure2012>
+  <crs:GradientBasedCorrections>
+   <rdf:Seq>
+    <rdf:li rdf:parseType='Resource'>
+     <crs:CorrectionActive>True</crs:CorrectionActive>
+     <crs:CorrectionAmount>1.000000</crs:CorrectionAmount>
+     <crs:CorrectionMasks>
+      <rdf:Seq>
+       <rdf:li rdf:parseType='Resource'>
+        <crs:FullX>0.102497</crs:FullX>
+        <crs:FullY>0.006250</crs:FullY>
+        <crs:MaskValue>1.000000</crs:MaskValue>
+        <crs:What>Mask/Gradient</crs:What>
+        <crs:ZeroX>0.233803</crs:ZeroX>
+        <crs:ZeroY>0.137234</crs:ZeroY>
+       </rdf:li>
+      </rdf:Seq>
+     </crs:CorrectionMasks>
+     <crs:LocalBlacks2012>0.000000</crs:LocalBlacks2012>
+     <crs:LocalBrightness>0.000000</crs:LocalBrightness>
+     <crs:LocalClarity>0.000000</crs:LocalClarity>
+     <crs:LocalClarity2012>0.000000</crs:LocalClarity2012>
+     <crs:LocalContrast>0.000000</crs:LocalContrast>
+     <crs:LocalContrast2012>0.000000</crs:LocalContrast2012>
+     <crs:LocalDefringe>0.000000</crs:LocalDefringe>
+     <crs:LocalDehaze>0.000000</crs:LocalDehaze>
+     <crs:LocalExposure>0.000000</crs:LocalExposure>
+     <crs:LocalExposure2012>-0.062500</crs:LocalExposure2012>
+     <crs:LocalHighlights2012>0.000000</crs:LocalHighlights2012>
+     <crs:LocalHue>0.000000</crs:LocalHue>
+     <crs:LocalLuminanceNoise>0.000000</crs:LocalLuminanceNoise>
+     <crs:LocalMoire>0.000000</crs:LocalMoire>
+     <crs:LocalSaturation>0.000000</crs:LocalSaturation>
+     <crs:LocalShadows2012>0.000000</crs:LocalShadows2012>
+     <crs:LocalSharpness>0.000000</crs:LocalSharpness>
+     <crs:LocalTemperature>-0.010000</crs:LocalTemperature>
+     <crs:LocalTexture>0.000000</crs:LocalTexture>
+     <crs:LocalTint>0.000000</crs:LocalTint>
+     <crs:LocalWhites2012>0.000000</crs:LocalWhites2012>
+     <crs:What>Correction</crs:What>
+    </rdf:li>
+   </rdf:Seq>
+  </crs:GradientBasedCorrections>
+  <crs:GrainAmount>0</crs:GrainAmount>
+  <crs:GreenHue>0</crs:GreenHue>
+  <crs:GreenSaturation>0</crs:GreenSaturation>
+  <crs:HasCrop>True</crs:HasCrop>
+  <crs:HasSettings>True</crs:HasSettings>
+  <crs:Highlights2012>-90</crs:Highlights2012>
+  <crs:HueAdjustmentAqua>+100</crs:HueAdjustmentAqua>
+  <crs:HueAdjustmentBlue>+13</crs:HueAdjustmentBlue>
+  <crs:HueAdjustmentGreen>-100</crs:HueAdjustmentGreen>
+  <crs:HueAdjustmentMagenta>0</crs:HueAdjustmentMagenta>
+  <crs:HueAdjustmentOrange>-2</crs:HueAdjustmentOrange>
+  <crs:HueAdjustmentPurple>0</crs:HueAdjustmentPurple>
+  <crs:HueAdjustmentRed>0</crs:HueAdjustmentRed>
+  <crs:HueAdjustmentYellow>-23</crs:HueAdjustmentYellow>
+  <crs:LensManualDistortionAmount>0</crs:LensManualDistortionAmount>
+  <crs:LensProfileDigest>6A91051894479F44BCA30295C4893668</crs:LensProfileDigest>
+  <crs:LensProfileDistortionScale>100</crs:LensProfileDistortionScale>
+  <crs:LensProfileEnable>1</crs:LensProfileEnable>
+  <crs:LensProfileFilename>SONY (TAMRON 28-75mm F_2.8 Di III RXD A036) - RAW.lcp</crs:LensProfileFilename>
+  <crs:LensProfileIsEmbedded>False</crs:LensProfileIsEmbedded>
+  <crs:LensProfileName>Adobe (TAMRON 28-75mm F/2.8 Di III RXD A036, SONY)</crs:LensProfileName>
+  <crs:LensProfileSetup>Auto</crs:LensProfileSetup>
+  <crs:LensProfileVignettingScale>100</crs:LensProfileVignettingScale>
+  <crs:LuminanceAdjustmentAqua>0</crs:LuminanceAdjustmentAqua>
+  <crs:LuminanceAdjustmentBlue>0</crs:LuminanceAdjustmentBlue>
+  <crs:LuminanceAdjustmentGreen>-28</crs:LuminanceAdjustmentGreen>
+  <crs:LuminanceAdjustmentMagenta>0</crs:LuminanceAdjustmentMagenta>
+  <crs:LuminanceAdjustmentOrange>0</crs:LuminanceAdjustmentOrange>
+  <crs:LuminanceAdjustmentPurple>0</crs:LuminanceAdjustmentPurple>
+  <crs:LuminanceAdjustmentRed>+58</crs:LuminanceAdjustmentRed>
+  <crs:LuminanceAdjustmentYellow>0</crs:LuminanceAdjustmentYellow>
+  <crs:LuminanceNoiseReductionContrast>12</crs:LuminanceNoiseReductionContrast>
+  <crs:LuminanceNoiseReductionDetail>50</crs:LuminanceNoiseReductionDetail>
+  <crs:LuminanceSmoothing>35</crs:LuminanceSmoothing>
+  <crs:OverrideLookVignette>False</crs:OverrideLookVignette>
+  <crs:ParametricDarks>+43</crs:ParametricDarks>
+  <crs:ParametricHighlightSplit>75</crs:ParametricHighlightSplit>
+  <crs:ParametricHighlights>0</crs:ParametricHighlights>
+  <crs:ParametricLights>0</crs:ParametricLights>
+  <crs:ParametricMidtoneSplit>50</crs:ParametricMidtoneSplit>
+  <crs:ParametricShadowSplit>25</crs:ParametricShadowSplit>
+  <crs:ParametricShadows>0</crs:ParametricShadows>
+  <crs:PerspectiveAspect>0</crs:PerspectiveAspect>
+  <crs:PerspectiveHorizontal>0</crs:PerspectiveHorizontal>
+  <crs:PerspectiveRotate>0.0</crs:PerspectiveRotate>
+  <crs:PerspectiveScale>100</crs:PerspectiveScale>
+  <crs:PerspectiveVertical>0</crs:PerspectiveVertical>
+  <crs:PerspectiveX>0.00</crs:PerspectiveX>
+  <crs:PerspectiveY>0.00</crs:PerspectiveY>
+  <crs:PostCropVignetteAmount>-10</crs:PostCropVignetteAmount>
+  <crs:PostCropVignetteFeather>50</crs:PostCropVignetteFeather>
+  <crs:PostCropVignetteHighlightContrast>0</crs:PostCropVignetteHighlightContrast>
+  <crs:PostCropVignetteMidpoint>50</crs:PostCropVignetteMidpoint>
+  <crs:PostCropVignetteRoundness>0</crs:PostCropVignetteRoundness>
+  <crs:ProcessVersion>11.0</crs:ProcessVersion>
+  <crs:RedHue>+50</crs:RedHue>
+  <crs:RedSaturation>+49</crs:RedSaturation>
+  <crs:Saturation>-2</crs:Saturation>
+  <crs:SaturationAdjustmentAqua>0</crs:SaturationAdjustmentAqua>
+  <crs:SaturationAdjustmentBlue>0</crs:SaturationAdjustmentBlue>
+  <crs:SaturationAdjustmentGreen>-100</crs:SaturationAdjustmentGreen>
+  <crs:SaturationAdjustmentMagenta>0</crs:SaturationAdjustmentMagenta>
+  <crs:SaturationAdjustmentOrange>-7</crs:SaturationAdjustmentOrange>
+  <crs:SaturationAdjustmentPurple>0</crs:SaturationAdjustmentPurple>
+  <crs:SaturationAdjustmentRed>+15</crs:SaturationAdjustmentRed>
+  <crs:SaturationAdjustmentYellow>0</crs:SaturationAdjustmentYellow>
+  <crs:ShadowTint>0</crs:ShadowTint>
+  <crs:Shadows2012>+47</crs:Shadows2012>
+  <crs:SharpenDetail>15</crs:SharpenDetail>
+  <crs:SharpenEdgeMasking>71</crs:SharpenEdgeMasking>
+  <crs:SharpenRadius>+1.1</crs:SharpenRadius>
+  <crs:Sharpness>50</crs:Sharpness>
+  <crs:SplitToningBalance>0</crs:SplitToningBalance>
+  <crs:SplitToningHighlightHue>41</crs:SplitToningHighlightHue>
+  <crs:SplitToningHighlightSaturation>14</crs:SplitToningHighlightSaturation>
+  <crs:SplitToningShadowHue>223</crs:SplitToningShadowHue>
+  <crs:SplitToningShadowSaturation>19</crs:SplitToningShadowSaturation>
+  <crs:Temperature>3850</crs:Temperature>
+  <crs:Texture>0</crs:Texture>
+  <crs:Tint>+15</crs:Tint>
+  <crs:ToneCurveName2012>Custom</crs:ToneCurveName2012>
+  <crs:UprightCenterMode>0</crs:UprightCenterMode>
+  <crs:UprightCenterNormX>0.5</crs:UprightCenterNormX>
+  <crs:UprightCenterNormY>0.5</crs:UprightCenterNormY>
+  <crs:UprightDependentDigest>373F74FF3E00064AC02E3EED87326F85</crs:UprightDependentDigest>
+  <crs:UprightFocalLength35mm>73.105793533</crs:UprightFocalLength35mm>
+  <crs:UprightFocalMode>0</crs:UprightFocalMode>
+  <crs:UprightPreview>False</crs:UprightPreview>
+  <crs:UprightTransformCount>6</crs:UprightTransformCount>
+  <crs:UprightTransform_0>1.000000000,0.000000000,0.000000000,0.000000000,1.000000000,0.000000000,0.000000000,0.000000000,1.000000000</crs:UprightTransform_0>
+  <crs:UprightTransform_1>1.000590114,-0.010046215,-0.001097551,-0.017009895,0.985899910,-0.002676563,0.005605279,-0.035744834,0.994394721</crs:UprightTransform_1>
+  <crs:UprightTransform_2>0.998559435,-0.025225778,-0.000508597,-0.017818680,1.001376049,-0.023502419,-0.027932813,-0.072556425,1.027932813</crs:UprightTransform_2>
+  <crs:UprightTransform_3>1.019649681,0.008990598,-0.014320139,-0.020208511,1.019649681,0.000279415,0.000000000,0.000000000,1.000000000</crs:UprightTransform_3>
+  <crs:UprightTransform_4>1.017176511,0.001959811,-0.009680902,-0.019018719,1.029844898,0.000180987,-0.029311649,-0.000000306,1.029311648</crs:UprightTransform_4>
+  <crs:UprightTransform_5>1.000000000,0.000000000,0.000000000,0.000000000,1.000000000,0.000000000,0.000000000,0.000000000,1.000000000</crs:UprightTransform_5>
+  <crs:UprightVersion>151388160</crs:UprightVersion>
+  <crs:Version>13.2</crs:Version>
+  <crs:Vibrance>+15</crs:Vibrance>
+  <crs:VignetteAmount>0</crs:VignetteAmount>
+  <crs:Whites2012>-60</crs:Whites2012>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:dc='http://purl.org/dc/elements/1.1/'>
+  <dc:format>image/jpeg</dc:format>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:exif='http://ns.adobe.com/exif/1.0/'>
+  <exif:ApertureValue>24361/8200</exif:ApertureValue>
+  <exif:BrightnessValue>6787/1280</exif:BrightnessValue>
+  <exif:ColorSpace>1</exif:ColorSpace>
+  <exif:ComponentsConfiguration>
+   <rdf:Seq>
+    <rdf:li>1</rdf:li>
+    <rdf:li>2</rdf:li>
+    <rdf:li>3</rdf:li>
+    <rdf:li>0</rdf:li>
+   </rdf:Seq>
+  </exif:ComponentsConfiguration>
+  <exif:Contrast>0</exif:Contrast>
+  <exif:CustomRendered>0</exif:CustomRendered>
+  <exif:DateTimeOriginal>2021-04-14T15:02:37</exif:DateTimeOriginal>
+  <exif:DigitalZoomRatio>1/1</exif:DigitalZoomRatio>
+  <exif:ExifVersion>0231</exif:ExifVersion>
+  <exif:ExposureBiasValue>0/1</exif:ExposureBiasValue>
+  <exif:ExposureMode>0</exif:ExposureMode>
+  <exif:ExposureProgram>3</exif:ExposureProgram>
+  <exif:ExposureTime>1/2000</exif:ExposureTime>
+  <exif:FNumber>14/5</exif:FNumber>
+  <exif:FileSource>3</exif:FileSource>
+  <exif:Flash rdf:parseType='Resource'>
+   <exif:Fired>False</exif:Fired>
+   <exif:Function>False</exif:Function>
+   <exif:Mode>2</exif:Mode>
+   <exif:RedEyeMode>False</exif:RedEyeMode>
+   <exif:Return>0</exif:Return>
+  </exif:Flash>
+  <exif:FlashpixVersion>0100</exif:FlashpixVersion>
+  <exif:FocalLength>75/1</exif:FocalLength>
+  <exif:FocalLengthIn35mmFilm>75</exif:FocalLengthIn35mmFilm>
+  <exif:FocalPlaneResolutionUnit>3</exif:FocalPlaneResolutionUnit>
+  <exif:FocalPlaneXResolution>950186/439</exif:FocalPlaneXResolution>
+  <exif:FocalPlaneYResolution>950186/439</exif:FocalPlaneYResolution>
+  <exif:ISOSpeedRatings>
+   <rdf:Seq>
+    <rdf:li>1250</rdf:li>
+   </rdf:Seq>
+  </exif:ISOSpeedRatings>
+  <exif:LightSource>0</exif:LightSource>
+  <exif:MaxApertureValue>24361/8200</exif:MaxApertureValue>
+  <exif:MeteringMode>5</exif:MeteringMode>
+  <exif:PixelXDimension>1305</exif:PixelXDimension>
+  <exif:PixelYDimension>2000</exif:PixelYDimension>
+  <exif:Saturation>0</exif:Saturation>
+  <exif:SceneCaptureType>0</exif:SceneCaptureType>
+  <exif:SceneType>1</exif:SceneType>
+  <exif:Sharpness>0</exif:Sharpness>
+  <exif:ShutterSpeedValue>16986/1549</exif:ShutterSpeedValue>
+  <exif:WhiteBalance>0</exif:WhiteBalance>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:exifEX='http://cipa.jp/exif/1.0/'>
+  <exifEX:LensModel>E 28-75mm F2.8-2.8</exifEX:LensModel>
+  <exifEX:LensSpecification>
+   <rdf:Seq>
+    <rdf:li>28/1</rdf:li>
+    <rdf:li>75/1</rdf:li>
+    <rdf:li>14/5</rdf:li>
+    <rdf:li>14/5</rdf:li>
+   </rdf:Seq>
+  </exifEX:LensSpecification>
+  <exifEX:RecommendedExposureIndex>1250</exifEX:RecommendedExposureIndex>
+  <exifEX:SensitivityType>2</exifEX:SensitivityType>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:photoshop='http://ns.adobe.com/photoshop/1.0/'>
+  <photoshop:ColorMode>3</photoshop:ColorMode>
+  <photoshop:DateCreated>2021-04-14</photoshop:DateCreated>
+  <photoshop:DocumentAncestors>
+   <rdf:Bag>
+    <rdf:li>xmp.did:9012168b-721d-457e-bcd4-2d1e898da6ed</rdf:li>
+   </rdf:Bag>
+  </photoshop:DocumentAncestors>
+  <photoshop:ICCProfile>sRGB IEC61966-2.1</photoshop:ICCProfile>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:tiff='http://ns.adobe.com/tiff/1.0/'>
+  <tiff:BitsPerSample>
+   <rdf:Seq>
+    <rdf:li>8</rdf:li>
+   </rdf:Seq>
+  </tiff:BitsPerSample>
+  <tiff:Compression>6</tiff:Compression>
+  <tiff:ImageLength>1200</tiff:ImageLength>
+  <tiff:ImageWidth>783</tiff:ImageWidth>
+  <tiff:Make>SONY</tiff:Make>
+  <tiff:Model>ILCE-7RM3</tiff:Model>
+  <tiff:Orientation>1</tiff:Orientation>
+  <tiff:ResolutionUnit>2</tiff:ResolutionUnit>
+  <tiff:Software>Adobe Photoshop 22.3 (Macintosh)</tiff:Software>
+  <tiff:XResolution>72/1</tiff:XResolution>
+  <tiff:YCbCrPositioning>1</tiff:YCbCrPositioning>
+  <tiff:YCbCrSubSampling>
+   <rdf:Seq>
+    <rdf:li>1</rdf:li>
+    <rdf:li>1</rdf:li>
+   </rdf:Seq>
+  </tiff:YCbCrSubSampling>
+  <tiff:YResolution>72/1</tiff:YResolution>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:xmp='http://ns.adobe.com/xap/1.0/'>
+  <xmp:CreateDate>2021-04-14T15:02:37</xmp:CreateDate>
+  <xmp:CreatorTool>ILCE-7RM3 v3.10</xmp:CreatorTool>
+  <xmp:MetadataDate>2021-04-16T19:45:07+08:00</xmp:MetadataDate>
+  <xmp:ModifyDate>2021-04-16T19:45:07</xmp:ModifyDate>
+  <xmp:Rating>5</xmp:Rating>
+ </rdf:Description>
+
+ <rdf:Description rdf:about=''
+  xmlns:stRef='http://ns.adobe.com/xap/1.0/sType/ResourceRef#'
+  xmlns:xmpMM='http://ns.adobe.com/xap/1.0/mm/'>
+  <xmpMM:DerivedFrom rdf:parseType='Resource'>
+   <stRef:documentID>xmp.did:9012168b-721d-457e-bcd4-2d1e898da6ed</stRef:documentID>
+   <stRef:instanceID>xmp.iid:276f7668-70df-4dbc-9bf8-484f9ace6a26</stRef:instanceID>
+   <stRef:originalDocumentID>E11C49CCBA7A0C4EF8F17BA41BD9E74D</stRef:originalDocumentID>
+  </xmpMM:DerivedFrom>
+  <xmpMM:DocumentID>adobe:docid:photoshop:6c701230-d8de-2046-ae6b-797188177a98</xmpMM:DocumentID>
+  <xmpMM:InstanceID>xmp.iid:0ae15b39-d8af-4466-9fa3-915dcf0c19f0</xmpMM:InstanceID>
+  <xmpMM:OriginalDocumentID>E11C49CCBA7A0C4EF8F17BA41BD9E74D</xmpMM:OriginalDocumentID>
+ </rdf:Description>
+</rdf:RDF>
+</x:xmpmeta>
+<?xpacket end='w'?>
